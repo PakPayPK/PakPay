@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">PakPay</string>
+    <string name="demo_badge">DEMO</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_buy">Buy</string>
+    <string name="nav_account">Account</string>
+    <string name="nav_team">Team</string>
+    <string name="nav_mine">Mine</string>
+    <string name="title_buy_token">Buy Token</string>
+    <string name="title_my_account">My Account</string>
+    <string name="title_my_team">My Team</string>
+    <string name="title_mine">Mine</string>
+    <string name="total_assets">TOTAL ASSETS</string>
+    <string name="dummy_balance">Rs 0.00</string>
+    <string name="rate_note">1 PKR = 1 Token</string>
+    <string name="todays_earnings">TODAY\'S EARNINGS</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="news_section">News</string>
+    <string name="news_app_install">APP Registration &amp; Installation</string>
+    <string name="confirm_buy">Confirm Buy</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="deposit">Deposit</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="copy">Copy</string>
+    <string name="logout">Logout</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Register</string>
+</resources>

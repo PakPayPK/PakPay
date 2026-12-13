@@ -1,4 +1,4 @@
-name: Build APK
+ name: Build APK
 on: [push]
 jobs:
   build:
@@ -9,6 +9,9 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
+      - run: |
+          keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+          keytool -genkey -v -keystore app/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US" || true
       - run: chmod +x gradlew
       - run: ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
